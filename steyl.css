@@ -1,0 +1,33 @@
+body {
+background: rgba(42, 93, 90, 1);    
+}
+
+
+.wrapp {
+    box-sizing: border-box;
+border: 10px solid rgba(255, 6, 6, 1);
+background: rgba(0, 0, 0, 1);
+width: 580px;
+padding: 20px;
+margin-left: 30%;
+margin-top: 45px;
+}
+
+
+.shox {
+   background: rgba(49, 19, 19, 1);
+   color: white;
+   width: 300px;
+   padding: 5px;
+   text-align: center;
+   margin-left: 39%;
+}
+
+
+
+
+p {
+    background: rgba(31, 232, 183, 1);
+    padding: 10px;
+    width: 500px;
+}
